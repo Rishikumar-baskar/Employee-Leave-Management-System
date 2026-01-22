@@ -1,0 +1,18 @@
+.report-generator {
+  width: 100%;
+}
+
+.report-filters {
+  margin-bottom: 2rem;
+}
+
+.report-filters h4 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.report-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}

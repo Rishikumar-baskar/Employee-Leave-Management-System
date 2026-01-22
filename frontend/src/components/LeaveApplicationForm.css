@@ -1,0 +1,25 @@
+.leave-form {
+  width: 100%;
+}
+
+.form-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+}
+
+.days-info {
+  padding: 0.75rem;
+  background: #f0f0ff;
+  border-radius: 5px;
+  color: #667eea;
+  font-weight: 500;
+}

@@ -1,0 +1,12 @@
+.employee-list {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.badge-role {
+  background: #667eea;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+}
